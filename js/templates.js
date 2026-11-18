@@ -7,8 +7,8 @@ export function movieCardTemplate(data) {
                     <h4>Director: ${data.director}</h4>
                     <h4>Rotten Tomatoes Score: ${data.rt_score}</h4>
                     <p>${data.description}</p>
-                    <button class="add-to-wishlist">star</button>
-                    <button class="hide">thumbs down</button>
+                    <button class="add-to-wishlist"><img src="images/star.png" alt="Click to add to Watch List"></button>
+                    <button class="hide"><img src="images/thumbs-down.png" alt="Click to hide this film"></button>
                 </section>`;
     card.innerHTML = html;
     return card;

@@ -251,6 +251,8 @@ a {
     border-radius: 10px;
     border: none;
     box-shadow: #333;
+    max-width: 40px;
+    height: auto;
 }
 
 /* footer */
