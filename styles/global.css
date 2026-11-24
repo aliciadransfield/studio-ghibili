@@ -1,0 +1,33 @@
+* img {
+    max-width: 100%;
+    height: auto;
+}
+.main {
+    background-color: var(--ivory);
+    max-width: 100%;
+    font-family: var(--bs-normal-font-family);
+}
+
+h1 {
+    font-family: var(--bs-bold-font-family);
+    color: var(--navy);
+    text-align: center;
+    font-size: 35px;
+}
+
+h2 {
+    font-family: var(--bs-bold-font-family);
+    color: var(--navy);
+    text-align: center;
+    font-size: 25px; 
+}
+
+p {
+    font-family: var(--bs-normal-font-family);
+    color: var(--body-text);
+    font-size: 17px;
+}
+
+@media screen and (max-width: 600px) {
+    
+}

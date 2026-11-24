@@ -1,0 +1,203 @@
+.history {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+    padding-bottom: 40px;
+}
+
+/* about Miyazaki */
+
+.miyazaki {
+    grid-template-columns: 1fr 1fr 1fr;
+    display: grid;
+}
+
+.miyazaki img {
+    grid-column: 1/2;
+    grid-row: 1/3;
+    max-width: 250px;
+    width: 100%;
+    padding-top: 25px;
+}
+
+.miyazaki h2 {
+    grid-column: 2/4;
+    text-align: left;
+    margin-left: 40px;
+}
+.miyazaki p {
+    grid-column: 2/4;
+    margin-left: 40px;
+}
+
+/* about Takahata */
+
+.takahata {
+    grid-template-columns: 1fr 1fr 1fr;
+    display: grid;
+}
+
+.takahata img {
+    grid-column: 3/4;
+    grid-row: 1/3;
+    max-width: 250px;
+    width: 100%;
+    padding-top: 25px;
+}
+.takahata p {
+    grid-column: 1/3;
+    margin-right: 40px;
+}
+.flying {
+    grid-column: 1/3;
+    max-width: 750px;
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+/* Important Films */
+
+.brief-film-history {
+    grid-template-columns: 1fr 1fr 1fr;
+    display: grid;
+}
+
+.brief-film-history img {
+    grid-column: 1/2;
+    grid-row: 1/3;
+    max-width: 350px;
+    width: 100%;
+    padding-top: 25px;
+}
+
+.brief-film-history h2 {
+    grid-column: 2/4;
+    grid-row: 1/2;
+    text-align: left;
+    margin-left: 40px;
+}
+.brief-film-history p {
+    grid-column: 2/4;
+    margin-left: 40px;
+}
+
+/* Translations*/
+
+.translation {
+    grid-template-columns: 1fr 1fr 1fr;
+    display: grid;
+}
+
+.translation img {
+    grid-column: 3/4;
+    grid-row: 1/3;
+    max-width: 350px;
+    width: 100%;
+    padding-top: 25px;
+}
+
+.translation h2 {
+    grid-column: 1/3;
+    grid-row: 1/2;
+    text-align: left;
+    margin-right: 40px;
+}
+.translation p {
+    grid-column: 1/3;
+    margin-right: 40px;
+}
+
+@media screen and (max-width: 600px) {
+    .history {
+        width: 95%;
+        padding-bottom: 30px;
+    }
+
+    /* about Miyazaki */
+
+    .miyazaki {
+        grid-template-columns: 1fr;
+    }
+
+    .miyazaki img {
+        grid-column: 1/4;
+        grid-row: 3/4;
+        width: 100%;
+        padding-top: 25px;
+        justify-self: center;
+    }
+
+    .miyazaki h2 {
+        grid-column: 1/4;
+        text-align: center;
+        margin-left: 0px;
+    }
+    .miyazaki p {
+        grid-column: 1/4;
+        margin-left: 0px;
+    }
+
+    /* about Takahata */
+
+    .takahata {
+        grid-template-columns: 1fr;
+    }
+
+    .takahata img {
+        grid-column: 1/2;
+        grid-row: 2/3;
+        width: 100%;
+        padding-top: 20px;
+        justify-self: center;
+    }
+    .takahata p {
+        margin-right: 0px;
+    }
+
+    /* Important Films */
+
+    .brief-film-history {
+        grid-template-columns: 1fr;
+    }
+
+    .brief-film-history img {
+        grid-column: 1/4;
+        grid-row: 3/4;
+        padding-top: 0px;
+    }
+
+    .brief-film-history h2 {
+        grid-column: 1/4;
+        text-align: center;
+        margin-left: 0px;
+    }
+    .brief-film-history p {
+        grid-column: 1/4;
+        margin-left: 0px;
+    }
+
+    /* Translations*/
+
+    .translation {
+        grid-template-columns: 1fr;
+        display: grid;
+    }
+
+    .translation img {
+        grid-column: 1/4;
+        grid-row: 3/4;
+        padding-top: 15px;
+        margin: auto;
+    }
+
+    .translation h2 {
+        grid-column: 1/4;
+        text-align: center;
+        margin-right: 0px;
+    }
+    .translation p {
+        grid-column: 1/4;
+        margin-right: 0px;
+    }
+}

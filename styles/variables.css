@@ -1,0 +1,23 @@
+:root {
+    --pink: #fcb5aa;
+    --green: #78b189;
+    --navy: #08316f;
+    --ivory: #fffef1;
+    --body-text: #051c3f;
+
+    --bs-bold-font-family: "Zen Old Mincho", serif;
+    --bs-bold-font-weight: 700;
+    --bs-bold-font-style: normal;
+    
+    --bs-semibold-font-family: "Zen Old Mincho", serif;
+    --bs-semibold-font-weight: 600;
+    --bs-semibold-font-style: normal;
+    
+    --bs-normal-font-family: "Zen Old Mincho", serif;
+    --bs-normal-font-weight: 400;
+    --bs-normal-font-style: normal;
+}
+
+@media screen and (max-width: 600px) {
+    
+}
