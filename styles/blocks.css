@@ -21,10 +21,6 @@
     background-color: rgba(120, 177, 137, 0.4);
     border-radius: 15px;
     padding: 2rem;
-}
-
-
-#hero-content {
     text-align: center;
     max-width: 100ch;
     text-size-adjust: 100%;
@@ -76,6 +72,62 @@
     height: auto;
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 850px) {
+    .movie-gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 0 auto;
+        justify-items: center;
+    }
+
+    .movie-card img {
+        width: 80%;
+    }
+
+    #hero-content {
+        position: absolute;
+        top: 50px;
+        /* top: 50px; */
+        bottom: 30px;
+        left: 6%;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    #hero-content {
+    top: 10px;
+    bottom: 10px;
+    left: 4.5%;
+    width: 88%;
+    padding: 0.5rem;
+    text-align: center;
+    max-width: 100ch;
+    text-size-adjust: 80%;
+    }
+
+    #hero {
+        margin: 0;
+    }
+
+    #hero img {
+        height: 260px;
+    }
+
     
+}
+
+@media screen and (max-width: 400px)
+{
+    #hero-content {
+        text-size-adjust: 70%;
+    }
+    
+    .movie-card p {
+        height: 0;
+        overflow: hidden;
+    }
+
+    .movie-card {
+        width: 330px;
+    }
 }
