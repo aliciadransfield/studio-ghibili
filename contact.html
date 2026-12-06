@@ -44,13 +44,13 @@
             </div>
             <div class="rightnav">
                 <div class="search">
-                    <form class="searchbar" role="search">
-                        <input type="text" placeholder="Search" aria-label="Search">
+                    <form class="searchbar" id="searchForm" role="search">
+                        <input type="search" id="searchInput" placeholder="Search" aria-label="Search">
                         <button type="submit" aria-label="Submit search">
-                            <!-- I need to make the icon current placeholder -->
-                            <img src="images/search.png" class="magnifine" alt="magnifine glass">
+                            <img src="images/search.png" class="magnifine" alt="magnifying glass">
                         </button>
                     </form>
+                    <div id="searchResults" class="search-results"></div>
                 </div>
                 <div class="profile">
                     <img src="images/profile.png"> 
