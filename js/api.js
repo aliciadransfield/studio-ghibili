@@ -21,7 +21,7 @@ const endpoints = [
     // "vehicles"
 ];
 
-export async function getAllGhibliData() {
+async function getAllGhibliData() {
     try {
         const allData = {};
         for (const endpoint of endpoints) {
