@@ -9,7 +9,7 @@ const pages = [
 const searchForm = document.getElementById("searchForm");
 const searchInput = document.getElementById("searchInput");
 const searchResults = document.getElementById("searchResults");
-const searchButton= document.getElementById("submit");
+const searchButton= document.querySelector(".search button");
 
 console.log(searchButton);
 // Search
