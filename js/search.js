@@ -14,8 +14,10 @@ const searchButton= document.querySelector(".search button");
 console.log(searchButton);
 // Search
 searchButton.addEventListener("submit", async function(event) {
-    event.preventDefault();
+    console.log("Event Triggered");
+    // event.preventDefault();
     const searchTerm = searchInput.value.toLowerCase().trim();
+    console.log(searchTerm);
     searchResults.innerHTML = "";
     if (!searchTerm) return;
     const results = [];
