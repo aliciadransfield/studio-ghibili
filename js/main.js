@@ -1,5 +1,7 @@
 import { getMovies } from "./api.js";
 import { movieCardTemplate } from "./templates.js";
+import "./search.js";
+
 const movieBox = document.querySelector(".movie-gallery");
 
 async function getMovieCard() {

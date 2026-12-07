@@ -1,6 +1,6 @@
 import { getMovies } from "./api.js";
 
-// Your website pages
+// Website pages
 const pages = [
     "index.html",
     "watchLater.html",
