@@ -14,7 +14,7 @@ const searchInput = document.getElementById("searchInput");
 const searchResults = document.getElementById("searchResults");
 const searchButton = document.querySelector(".search button");
 
-console.log(searchButton);
+// console.log(searchButton);
 // Search
 searchForm.addEventListener("submit", function (event) {
   event.preventDefault();

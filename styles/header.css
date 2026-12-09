@@ -22,13 +22,23 @@ header {
     justify-self: start;
 }
 
-.nav ul {
+details summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+details ul {
     list-style-type: none;
     display: flex;
-    gap: 12px;
-    padding: 10px;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
     font-family: var(--bs-bold-font-family);
     font-size: 18px;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
 }
 
 .nav a:hover {
