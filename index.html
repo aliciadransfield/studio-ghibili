@@ -76,6 +76,36 @@
                     figure out where to start, so take this quiz and we will recommend the next ghibli film to watch.
                 </h3>
                 <button id="quiz-button">Take the Quiz!</button>
+                <dialog id="ghibli-quiz">
+                    <form action="" id="ghibli-quiz-form">
+                        <p>What are you looking for most right now?</p>
+                            <form>
+                            <input type="radio" id="adventure" name="genre" value="Adventure">
+                            <label for="adventure">Adventure</label><br>
+                            <input type="radio" id="comfort" name="genre" value="Comfort">
+                            <label for="comfort">Comfort</label><br>
+                            </form>
+                        <p>Do you prefer:</p>
+                        <form action="">
+                            <input type="radio" id="fantasy" name="style" value="Fantasy">
+                            <label for="fantasy">Fantasy</label><br>
+                            <input type="radio" id="realism" name="style" value="Realism">
+                            <label for="realism">Realism</label>
+                        </form>
+                        <p>What mood are you in?</p>
+                        <form action="">
+                            <input type="radio" id="exciting" name="tone" value="Exciting">
+                            <label for="exciting">Exciting</label>
+                            <input type="radio" id="emotional" name="tone" value="Emotional">
+                            <label for="emotional">Emotional</label>
+                        </form>
+                        <button type="submit" id="quiz-submit">Submit</button>
+                        <dialog id="sub-dialog">
+                            <div id="results-box"></div>
+                            <button id="exit">Exit Quiz</button>
+                        </dialog>
+                    </form>
+                </dialog>
             </div>
         </div>
         <section class="movie-gallery">

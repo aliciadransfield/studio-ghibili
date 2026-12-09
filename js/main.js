@@ -14,3 +14,103 @@ async function getMovieCard() {
 }
 
 getMovieCard();
+
+const quiz_button = document.querySelector("#quiz-button");
+const quiz_submit = document.querySelector("#quiz-submit");
+const quiz_exit = document.querySelector("#exit");
+const modal = document.querySelector("#ghibli-quiz");
+const results = document.querySelector("#sub-dialog");
+
+quiz_button.addEventListener("click", openModal);
+quiz_submit.addEventListener("click", showResults);
+quiz_exit.addEventListener("click", closeModal)
+
+function openModal(e)
+{
+    modal.show();
+}
+
+async function showResults(e)
+{
+    e.preventDefault();
+    const movieData = await getMovies();
+    let movie = 0;
+
+    //I used AI here to help with the gathering the form values and selecting the right
+    // movie to display. I built the forms, buttons, and event listeners by myself
+
+    const genre =
+        document.querySelector('input[name="genre"]:checked')?.value;
+
+    const style =
+        document.querySelector('input[name="style"]:checked')?.value;
+
+    const tone =
+        document.querySelector('input[name="tone"]:checked')?.value;
+
+    let recommendation = "";
+
+    if (genre === "Adventure")
+    {
+        if (style === "Fantasy")
+        {
+            recommendation =
+                tone === "Exciting"
+                ? "Princess Mononoke" 
+                : "Spirited Away";
+            movie =
+                tone === "Exciting"
+                ? 8
+                : 10;
+        }
+        else
+        {
+            recommendation =
+                tone === "Exciting"
+                ? "The Wind Rises"
+                : "Whisper of the Heart";
+            movie =
+                tone === "Exciting"
+                ? 17
+                : 7;
+        }
+    }
+    else
+    {
+        if (style === "Fantasy")
+        {
+            recommendation =
+                tone === "Exciting"
+                ? "Howl's Moving Castle"
+                : "My Neighbor Totoro";
+            movie =
+                tone === "Exciting"
+                ? 12
+                : 2;
+        }
+        else
+        {
+            recommendation =
+                tone === "Exciting"
+                ? "Kiki's Delivery Service"
+                : "Only Yesterday";
+            movie =
+                tone === "Exciting"
+                ? 3
+                : 4;
+        }
+    }
+
+    document.querySelector("#results-box").textContent =
+        `You should watch ${recommendation}!`;
+    document.querySelector("#results-box").insertAdjacentHTML("beforeend", `<img src= ${movieData[movie].image}>`);
+
+    results.showModal();
+}
+
+
+function closeModal(e)
+{
+    modal.close();
+    results.close();
+}
