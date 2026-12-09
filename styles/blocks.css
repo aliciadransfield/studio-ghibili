@@ -36,6 +36,10 @@
     border-style: none;
 }
 
+button:hover {
+    cursor: pointer;
+}
+
 /* card styling */
 .movie-gallery {
     display: grid;

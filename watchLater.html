@@ -50,12 +50,14 @@
             </div>
             <div class="rightnav">
                 <div class="search">
-                    <form class="searchbar" role="search">
-                        <input type="text" placeholder="Search" aria-label="Search">
+                    <form id="searchForm" class="searchbar" role="search">
+                        <input type="text" id="searchInput" placeholder="Search" aria-label="Search">
                         <button type="submit" aria-label="Submit search">
                             <img src="images/search.png" class="magnifine" alt="magnifine glass">
                         </button>
                     </form>
+                </div>
+                <div id="searchResults" class="search-results" area-live="polite">
                 </div>
                 <div class="profile">
                     <img src="images/profile.png"> 
@@ -63,7 +65,10 @@
             </div>
         </section>
     </header>
-    <main><section class="movie-gallery"></section></main>
+    <main>
+        <div id="searchResults" class="search-results" aria-live="polite"></div>
+        <section class="movie-gallery"></section>
+    </main>
     <footer>
         <section class="footer">
             <div class="logo">

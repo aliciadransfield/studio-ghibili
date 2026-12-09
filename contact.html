@@ -50,12 +50,14 @@
             </div>
             <div class="rightnav">
                 <div class="search">
-                    <form class="searchbar" role="search">
-                        <input type="text" placeholder="Search" aria-label="Search">
+                    <form id="searchForm" class="searchbar" role="search">
+                        <input type="text" id="searchInput" placeholder="Search" aria-label="Search">
                         <button type="submit" aria-label="Submit search">
                             <img src="images/search.png" class="magnifine" alt="magnifine glass">
                         </button>
                     </form>
+                </div>
+                <div id="searchResults" class="search-results" area-live="polite">
                 </div>
                 <div class="profile">
                     <img src="images/profile.png"> 
@@ -64,6 +66,7 @@
         </section>
     </header>
     <main class="contact">
+        <div id="searchResults" class="search-results" aria-live="polite"></div>
         <h1>Contact Us</h1>
         <p>If you have anything that you would like to reach out to us about, please fill out this form and we will get back to you as soon as we can!</p>
         <div class="contact_form">

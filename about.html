@@ -50,13 +50,14 @@
             </div>
             <div class="rightnav">
                 <div class="search">
-                    <form class="searchbar" id="searchForm" role="search">
-                        <input type="search" id="searchInput" placeholder="Search" aria-label="Search">
-                        <button type="submit" aria-label="Submit search" id="submit">
-                            <img src="images/search.png" class="magnifine" alt="magnifying glass">
+                    <form id="searchForm" class="searchbar" role="search">
+                        <input type="text" id="searchInput" placeholder="Search" aria-label="Search">
+                        <button type="submit" aria-label="Submit search">
+                            <img src="images/search.png" class="magnifine" alt="magnifine glass">
                         </button>
                     </form>
-                    <div id="searchResults" class="search-results"></div>
+                </div>
+                <div id="searchResults" class="search-results" area-live="polite">
                 </div>
                 <div class="profile">
                     <img src="images/profile.png"> 
@@ -65,6 +66,7 @@
         </section>
     </header>
     <main>
+        <div id="searchResults" class="search-results" aria-live="polite"></div>
         <h1>About Studio Ghibli</h1>
         <section class="history">
             <div class="intro"></div>
