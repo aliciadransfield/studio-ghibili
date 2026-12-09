@@ -123,25 +123,27 @@ const saveBtn = document.getElementById("saveBtn");
  
 const welcomeText = document.getElementById("welcome");
 const nameInput = document.getElementById("nameInput");
-const themeSelect = document.getElementById("themeSelect");
- 
+
 // Open modal
 openBtn.addEventListener("click", () => {
     dialog.showModal();
 });
- 
+
 // Close modal
 closeBtn.addEventListener("click", () => {
     dialog.close();
 });
- 
+
 // Save settings
 saveBtn.addEventListener("click", () => {
-    const name = nameInput.value.trim();
-    const theme = themeSelect.value;
+    console.log("Save button triggered");
+    const themeSelect = document.querySelector("input[name='theme']:checked").value;
+    console.log(themeSelect);
+    // const name = nameInput.value.trim();
+    const name = document.querySelector("input[name='text']").value.trim();
  
     const url =
-        `index.html?name=${encodeURIComponent(name)}&theme=${theme}`;
+        `index.html?name=${encodeURIComponent(name)}&theme=${themeSelect}`;
  
     window.location.href = url;
 });

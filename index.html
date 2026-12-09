@@ -66,15 +66,26 @@
                     <dialog id="profileDialog">
                         <h2>Profile Settings</h2>
                         
-                        <section class="inputName">
+                        <!-- <section ">
                             <p>Name:  </p>
-                            <input type="text" id="nameInput" placeholder="Enter your name">
-                        </section>
-                        <!-- <select id="themeSelect">
+                        </section> -->
+                        <form action="" class="inputName" >
+                            <input type="text" id="nameInput" name="text" placeholder="Enter your name">
+                            <label for="text">Name: </label>
+                            
+                        </form>
+                        <!-- <select >
                             <option value="light">Light Mode</option>
                             <option value="dark">Dark Mode</option>
                         </select> -->
-
+                        <form action="" id="themeSelect">
+                            <label for="light">
+                                <input type="radio" id="light" name="theme" value="light">
+                                Light Mode</label>
+                            <label for="dark">
+                                <input type="radio" id="dark" name="theme" value="dark">
+                                Dark Mode</label>
+                        </form>
                         <button id="saveBtn">Save</button>
                         <button id="closeBtn">Cancel</button>
                     </dialog>
