@@ -1,0 +1,45 @@
+#ghibli-quiz {
+    background-color: var(--ivory);
+    font-family: var(--bs-normal-font-family);
+    border-color: var(--navy);
+    padding: 2rem 5rem;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+}
+
+form > p {
+    font-family: var(--bs-semibold-font-family);
+    font-weight: var(--bs-semibold-font-weight);
+    color: var(--navy);
+}
+
+#sub-dialog {
+    background-color: var(--ivory);
+    max-width: 500px;
+}
+
+#results-box > img{
+    max-width: 400px;
+    height: auto;
+    padding: 1rem;
+}
+
+#results-box {
+    font-family: var(--bs-semibold-font-family);
+    font-weight: var(--bs-semibold-font-weight);
+    color: var(--navy);
+    padding-top: .5rem;
+}

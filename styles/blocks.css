@@ -33,6 +33,7 @@
     font-family: var(--bs-semibold-font-family);
     font-weight: var(--bs-semibold-font-weight);
     font-style: var(--bs-semibold-font-style);
+    border-style: none;
 }
 
 /* card styling */

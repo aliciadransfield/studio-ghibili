@@ -79,26 +79,34 @@
                 <dialog id="ghibli-quiz">
                     <form action="" id="ghibli-quiz-form">
                         <p>What are you looking for most right now?</p>
-                            <form>
-                            <input type="radio" id="adventure" name="genre" value="Adventure">
-                            <label for="adventure">Adventure</label><br>
-                            <input type="radio" id="comfort" name="genre" value="Comfort">
-                            <label for="comfort">Comfort</label><br>
-                            </form>
+                        <div class="options">
+                            <label for="adventure">
+                                <input type="radio" id="adventure" name="genre" value="Adventure">
+                                Adventure
+                            </label>
+                            <label for="comfort">
+                                <input type="radio" id="comfort" name="genre" value="Comfort">
+                                Comfort
+                            </label>
+                        </div>
                         <p>Do you prefer:</p>
-                        <form action="">
-                            <input type="radio" id="fantasy" name="style" value="Fantasy">
-                            <label for="fantasy">Fantasy</label><br>
-                            <input type="radio" id="realism" name="style" value="Realism">
-                            <label for="realism">Realism</label>
-                        </form>
+                        <div class="options">
+                            <label for="fantasy">
+                                <input type="radio" id="fantasy" name="style" value="Fantasy">
+                                Fantasy</label>
+                            <label for="realism">
+                                <input type="radio" id="realism" name="style" value="Realism">
+                                Realism</label>
+                        </div>
                         <p>What mood are you in?</p>
-                        <form action="">
-                            <input type="radio" id="exciting" name="tone" value="Exciting">
-                            <label for="exciting">Exciting</label>
-                            <input type="radio" id="emotional" name="tone" value="Emotional">
-                            <label for="emotional">Emotional</label>
-                        </form>
+                        <div class="options">
+                            <label for="exciting">
+                                <input type="radio" id="exciting" name="tone" value="Exciting">
+                                Exciting</label>
+                            <label for="emotional">
+                                <input type="radio" id="emotional" name="tone" value="Emotional">
+                                Emotional</label>
+                        </div>
                         <button type="submit" id="quiz-submit">Submit</button>
                         <dialog id="sub-dialog">
                             <div id="results-box"></div>
