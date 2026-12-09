@@ -32,7 +32,8 @@ header {
 }
 
 .nav a:hover {
-    background-color: var(--green);
+    /* background-color: var(--green); */
+    color: var(--ivory);
     margin: auto;
 }
 
@@ -161,9 +162,79 @@ a {
     padding: 0px 5px;
 }
 
+#openProfileBtn {
+    max-width: 50px;
+    padding: 0px;
+    border-radius: 45%;
+    border-style: none;
+}
+
 .profile img {
     width: 30px;
     border-radius: 50%;
+    margin: auto;
+}
+
+/* .dark-mode {
+    background-color: #1e1e1e;
+    color: white;
+} */
+
+#profileDialog {
+    padding: 2rem;
+    border-radius: 10px;
+    border: none;
+}
+
+#profileDialog::backdrop {
+    background: rgba(0,0,0,.5);
+}
+
+.inputName {
+    display: grid;
+    grid-template-columns: auto 2fr;
+}
+
+.inputName > #nameInput,
+.inputName > p  {
+    height: 10px;
+    margin: 0;
+    padding: 5px;
+    margin-bottom: 1rem;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.dark-mode .modal-content {
+    background: #333;
+    color: white;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 0.8rem;
+    background-color: var(--pink);
+    border-radius: 15px;
+    font-family: var(--bs-semibold-font-family);
+    font-weight: var(--bs-semibold-font-weight);
+    font-style: var(--bs-semibold-font-style);
+    border-style: none;
+}
+
+button:hover {
+    cursor: pointer;
 }
 
 @media screen and (max-width: 600px) {

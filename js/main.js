@@ -101,8 +101,8 @@ async function showResults(e)
         }
     }
 
-    document.querySelector("#results-box").textContent =
-        `You should watch ${recommendation}!`;
+    const element = document.querySelector("#results-box");
+    element.textContent = `You should watch ${recommendation}!`;
     document.querySelector("#results-box").insertAdjacentHTML("beforeend", `<img src= ${movieData[movie].image}>`);
 
     results.showModal();
@@ -113,6 +113,60 @@ function closeModal(e)
 {
     modal.close();
     results.close();
+}
+
+// Profile Modal
+const dialog = document.getElementById("profileDialog");
+const openBtn = document.getElementById("openProfileBtn");
+const closeBtn = document.getElementById("closeBtn");
+const saveBtn = document.getElementById("saveBtn");
+ 
+const welcomeText = document.getElementById("welcome");
+const nameInput = document.getElementById("nameInput");
+const themeSelect = document.getElementById("themeSelect");
+ 
+// Open modal
+openBtn.addEventListener("click", () => {
+    dialog.showModal();
+});
+ 
+// Close modal
+closeBtn.addEventListener("click", () => {
+    dialog.close();
+});
+ 
+// Save settings
+saveBtn.addEventListener("click", () => {
+    const name = nameInput.value.trim();
+    const theme = themeSelect.value;
+ 
+    const url =
+        `index.html?name=${encodeURIComponent(name)}&theme=${theme}`;
+ 
+    window.location.href = url;
+});
+ 
+// Read URL parameters when page loads
+const params = new URLSearchParams(window.location.search);
+ 
+const name = params.get("name");
+const theme = params.get("theme");
+ 
+if (name) {
+    welcomeText.textContent = `Welcome back ${name}!`;
+}
+ 
+if (theme === "dark") {
+    document.body.classList.add("dark-mode");
+}
+ 
+// Fill modal fields with current values
+if (name) {
+    nameInput.value = name;
+}
+ 
+if (theme) {
+    themeSelect.value = theme;
 }
 
 // Validated Contact Form

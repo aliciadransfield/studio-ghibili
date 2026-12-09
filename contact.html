@@ -20,11 +20,11 @@
                         <img src="images/menu.png" class="hamberger-menu">
                     </button>
                     <ul>
-                        <li>
+                        <!-- <li>
                             <a href="index.html">
                                 <span>Home</span>
                             </a>
-                        </li>
+                        </li> -->
                         <li>
                             <a href="watchLater.html" >
                                 <span>Watch later</span>
@@ -35,11 +35,11 @@
                                 <span>About Ghibli</span>
                             </a>
                         </li>
-                        <!-- <li>
+                        <li>
                             <a href="contact.html">
                                 <span>Contact Us</span>
                             </a>
-                        </li> -->
+                        </li>
                     </ul>
                 </nav>
             </div>
@@ -60,7 +60,24 @@
                 <div id="searchResults" class="search-results" area-live="polite">
                 </div>
                 <div class="profile">
-                    <img src="images/profile.png"> 
+                    <button id="openProfileBtn" aria-label="Profile Settings">
+                        <img src="images/profile.png"> 
+                    </button>
+                    <dialog id="profileDialog">
+                        <h2>Profile Settings</h2>
+                        
+                        <section class="inputName">
+                            <p>Name:  </p>
+                            <input type="text" id="nameInput" placeholder="Enter your name">
+                        </section>
+                        <!-- <select id="themeSelect">
+                            <option value="light">Light Mode</option>
+                            <option value="dark">Dark Mode</option>
+                        </select> -->
+
+                        <button id="saveBtn">Save</button>
+                        <button id="closeBtn">Cancel</button>
+                    </dialog>
                 </div>
             </div>
         </section>

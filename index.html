@@ -60,13 +60,31 @@
                 <div id="searchResults" class="search-results" area-live="polite">
                 </div>
                 <div class="profile">
-                    <img src="images/profile.png"> 
+                    <button id="openProfileBtn" aria-label="Profile Settings">
+                        <img src="images/profile.png"> 
+                    </button>
+                    <dialog id="profileDialog">
+                        <h2>Profile Settings</h2>
+                        
+                        <section class="inputName">
+                            <p>Name:  </p>
+                            <input type="text" id="nameInput" placeholder="Enter your name">
+                        </section>
+                        <!-- <select id="themeSelect">
+                            <option value="light">Light Mode</option>
+                            <option value="dark">Dark Mode</option>
+                        </select> -->
+
+                        <button id="saveBtn">Save</button>
+                        <button id="closeBtn">Cancel</button>
+                    </dialog>
                 </div>
             </div>
         </section>
     </header>
     <main>
         <div id="hero">
+            <div id="welcome"></div>
             <div id="searchResults" class="search-results" aria-live="polite"></div>
             <img src="images/ghibli-hero.jpg" alt="a field of flowers with a winding river from ghibli gilm Howl's Moving Castle">
             <div id="hero-content">
