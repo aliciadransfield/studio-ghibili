@@ -22,12 +22,12 @@ header {
     justify-self: start;
 }
 
-details summary {
+/* details summary {
     list-style: none;
     cursor: pointer;
-}
+} */
 
-details ul {
+nav ul {
     list-style-type: none;
     display: flex;
     flex-direction: column;
@@ -37,9 +37,9 @@ details ul {
     font-size: 18px;
 }
 
-details summary::-webkit-details-marker {
+/* details summary::-webkit-details-marker {
     display: none;
-}
+} */
 
 .nav a:hover {
     /* background-color: var(--green); */
